@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Audio and Video Examples</title>
+  </head>
+
+  <body>
+    <main>
+      <h1>HTML Audio and Video Examples</h1>
+
+      <!-- Audio with a source URL -->
+      <section>
+        <h2>Audio with Source</h2>
+
+        <audio
+          src="https://cdn.freecodecamp.org/curriculum/js-music-player/cruising-for-a-musing.mp3"
+        ></audio>
+      </section>
+
+      <!-- Audio with playback controls -->
+      <section>
+        <h2>Audio with Controls</h2>
+
+        <audio
+          src="https://cdn.freecodecamp.org/curriculum/js-music-player/cruising-for-a-musing.mp3"
+          controls
+        ></audio>
+      </section>
+
+      <!-- Audio with loop -->
+      <section>
+        <h2>Looping Audio</h2>
+
+        <audio
+          src="https://cdn.freecodecamp.org/curriculum/js-music-player/can't-stay-down.mp3"
+          controls
+          loop
+        ></audio>
+      </section>
+
+      <!-- Muted audio -->
+      <section>
+        <h2>Muted Audio</h2>
+
+        <audio
+          src="https://cdn.freecodecamp.org/curriculum/js-music-player/can't-stay-down.mp3"
+          controls
+          muted
+        ></audio>
+      </section>
+
+      <!-- Audio with multiple source formats -->
+      <section>
+        <h2>Multiple Audio Formats</h2>
+
+        <audio controls>
+          <source src="audio.ogg" type="audio/ogg" />
+          <source src="audio.wav" type="audio/wav" />
+          <source src="audio.mp3" type="audio/mpeg" />
+
+          Your browser does not support the audio element.
+        </audio>
+      </section>
+
+      <!-- Video with playback controls -->
+      <section>
+        <h2>Video with Controls</h2>
+
+        <video
+          src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+          controls
+          width="400"
+        ></video>
+      </section>
+
+      <!-- Video with loop and muted -->
+      <section>
+        <h2>Looping Muted Video</h2>
+
+        <video
+          src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+          controls
+          loop
+          muted
+          width="400"
+        ></video>
+      </section>
+
+      <!-- Video with autoplay -->
+      <section>
+        <h2>Autoplay Video</h2>
+
+        <video
+          src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+          controls
+          autoplay
+          muted
+          width="400"
+        ></video>
+      </section>
+
+      <!-- Video with a poster image -->
+      <section>
+        <h2>Video with Poster</h2>
+
+        <video
+          src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+          controls
+          muted
+          poster="https://peach.blender.org/wp-content/uploads/title_anouncement.jpg?x11217"
+          width="400"
+        ></video>
+      </section>
+
+      <!-- Video with multiple source formats -->
+      <section>
+        <h2>Multiple Video Formats</h2>
+
+        <video
+          controls
+          width="400"
+          poster="https://peach.blender.org/wp-content/uploads/title_anouncement.jpg?x11217"
+        >
+          <source
+            src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+            type="video/mp4"
+          />
+          <source src="video.webm" type="video/webm" />
+
+          Your browser does not support the video element.
+        </video>
+      </section>
+    </main>
+  </body>
+</html>
