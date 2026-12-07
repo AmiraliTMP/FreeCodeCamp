@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Practical HTML examples demonstrating idiomatic text, emphasis, bring attention, strong importance, and description lists."
+    />
+    <title>Nuanced Semantic HTML Elements</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 32px 20px;
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+        color: #242424;
+        background-color: #f4f6f8;
+      }
+
+      header,
+      section,
+      footer {
+        margin-bottom: 24px;
+        padding: 24px;
+        background-color: #ffffff;
+        border: 1px solid #dddddd;
+        border-radius: 8px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        line-height: 1.3;
+      }
+
+      h2 {
+        padding-bottom: 8px;
+        border-bottom: 2px solid #e5e5e5;
+      }
+
+      .example-box {
+        margin: 16px 0;
+        padding: 16px;
+        background-color: #f1f4f8;
+        border-radius: 6px;
+      }
+
+      .italic-text {
+        font-style: italic;
+      }
+
+      .bold-text {
+        font-weight: bold;
+      }
+
+      .warning {
+        padding: 14px;
+        background-color: #fff3cd;
+        border-left: 4px solid #e0a000;
+      }
+
+      dl {
+        display: grid;
+        grid-template-columns: minmax(120px, 200px) 1fr;
+        gap: 12px;
+        margin: 20px 0;
+      }
+
+      dt {
+        font-weight: bold;
+      }
+
+      dd {
+        margin: 0;
+      }
+
+      code,
+      pre {
+        font-family: Consolas, monospace;
+      }
+
+      pre {
+        overflow-x: auto;
+        padding: 16px;
+        background-color: #eeeeee;
+        border-radius: 6px;
+      }
+
+      footer {
+        text-align: center;
+        color: #666666;
+      }
+
+      @media (max-width: 600px) {
+        dl {
+          grid-template-columns: 1fr;
+          gap: 4px;
+        }
+
+        dd {
+          margin-bottom: 12px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Nuanced Semantic HTML Elements</h1>
+      <p>
+        Explore the differences between elements that may look similar but
+        communicate different semantic meanings.
+      </p>
+    </header>
+
+    <main>
+      <section>
+        <h2>1. Idiomatic Text: i</h2>
+
+        <p>
+          The <code>i</code> element distinguishes text from its surrounding
+          content without indicating additional importance.
+        </p>
+
+        <div class="example-box">
+          <p>
+            There is a certain
+            <i lang="fr">je ne sais quoi</i>
+            in the air.
+          </p>
+
+          <p>The term <i>homo sapiens</i> refers to modern humans.</p>
+        </div>
+
+        <h3>HTML Example</h3>
+
+        <pre><code>&lt;p&gt;
+  There is a certain
+  &lt;i lang="fr"&gt;je ne sais quoi&lt;/i&gt;
+  in the air.
+&lt;/p&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>2. Emphasis: em</h2>
+
+        <p>
+          The <code>em</code> element adds emphasis to a specific part of the
+          content.
+        </p>
+
+        <div class="example-box">
+          <p>Never give up on <em>your</em> dreams.</p>
+
+          <p>I <em>really</em> enjoyed this project.</p>
+        </div>
+
+        <h3>HTML Example</h3>
+
+        <pre><code>&lt;p&gt;
+  Never give up on &lt;em&gt;your&lt;/em&gt; dreams.
+&lt;/p&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>3. Bring Attention: b</h2>
+
+        <p>
+          The <code>b</code> element draws attention to content without
+          indicating additional importance.
+        </p>
+
+        <div class="example-box">
+          <p>
+            We tested the <b>SuperSound 3000</b>, the <b>QuickCharge Pro</b>,
+            and the <b>EcoClean Vacuum</b>.
+          </p>
+        </div>
+
+        <h3>HTML Example</h3>
+
+        <pre><code>&lt;p&gt;
+  We tested the &lt;b&gt;SuperSound 3000&lt;/b&gt;
+  and the &lt;b&gt;QuickCharge Pro&lt;/b&gt;.
+&lt;/p&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>4. Strong Importance: strong</h2>
+
+        <p>
+          The <code>strong</code> element identifies content with strong
+          importance or urgency.
+        </p>
+
+        <div class="example-box">
+          <p class="warning">
+            <strong>Warning:</strong>
+            This product may cause allergic reactions.
+          </p>
+
+          <p>
+            <strong>Important:</strong>
+            Save your work before closing the editor.
+          </p>
+        </div>
+
+        <h3>HTML Example</h3>
+
+        <pre><code>&lt;p&gt;
+  &lt;strong&gt;Warning:&lt;/strong&gt;
+  This product may cause allergic reactions.
+&lt;/p&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>5. Description Lists</h2>
+
+        <p>
+          Description lists organize related terms and their corresponding
+          details.
+        </p>
+
+        <h3>Programming Terminology</h3>
+
+        <dl>
+          <dt>HTML</dt>
+          <dd>HyperText Markup Language</dd>
+
+          <dt>CSS</dt>
+          <dd>Cascading Style Sheets</dd>
+
+          <dt>JavaScript</dt>
+          <dd>
+            A programming language used to create interactive web experiences.
+          </dd>
+        </dl>
+
+        <h3>Product Specifications</h3>
+
+        <dl>
+          <dt>Processor</dt>
+          <dd>Intel Core i7</dd>
+
+          <dt>Memory</dt>
+          <dd>16 GB RAM</dd>
+
+          <dt>Storage</dt>
+          <dd>1 TB SSD</dd>
+        </dl>
+
+        <h3>Recipe Ingredients</h3>
+
+        <dl>
+          <dt>Flour</dt>
+          <dd>2 cups</dd>
+
+          <dt>Sugar</dt>
+          <dd>1/2 cup</dd>
+
+          <dt>Vegetable Oil</dt>
+          <dd>2 tablespoons</dd>
+        </dl>
+
+        <h3>HTML Example</h3>
+
+        <pre><code>&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;HyperText Markup Language&lt;/dd&gt;
+
+  &lt;dt&gt;CSS&lt;/dt&gt;
+  &lt;dd&gt;Cascading Style Sheets&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>6. CSS for Visual Styling</h2>
+
+        <p>
+          When text only needs visual styling without additional semantic
+          meaning, CSS is the appropriate solution.
+        </p>
+
+        <div class="example-box">
+          <p>
+            This sentence contains
+            <span class="italic-text">italic text</span>
+            and <span class="bold-text">bold text</span>
+            created using CSS.
+          </p>
+        </div>
+
+        <h3>CSS Example</h3>
+
+        <pre><code>.italic-text {
+  font-style: italic;
+}
+
+.bold-text {
+  font-weight: bold;
+}</code></pre>
+      </section>
+    </main>
+
+    <footer>
+      <p>Semantic HTML - freeCodeCamp Learning Archive</p>
+    </footer>
+  </body>
+</html>

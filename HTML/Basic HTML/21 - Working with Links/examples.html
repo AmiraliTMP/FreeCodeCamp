@@ -1,0 +1,103 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Working with Links</title>
+
+    <style>
+      a:link {
+        color: blue;
+      }
+
+      a:visited {
+        color: purple;
+      }
+
+      a:hover {
+        color: red;
+      }
+
+      a:focus {
+        color: green;
+        outline: 2px solid currentColor;
+      }
+
+      a:active {
+        color: black;
+      }
+    </style>
+  </head>
+
+  <body>
+    <main>
+      <h1>Working with Links</h1>
+
+      <section>
+        <h2>Target Attribute Examples</h2>
+
+        <p>
+          <a href="https://www.freecodecamp.org/" target="_self">
+            Open in the current tab
+          </a>
+        </p>
+
+        <p>
+          <a href="https://www.freecodecamp.org/" target="_blank">
+            Open in a new tab
+          </a>
+        </p>
+
+        <p>
+          <a href="https://www.freecodecamp.org/" target="_parent">
+            Open in the parent context
+          </a>
+        </p>
+
+        <p>
+          <a href="https://www.freecodecamp.org/" target="_top">
+            Open in the top-level context
+          </a>
+        </p>
+      </section>
+
+      <section>
+        <h2>Absolute URL</h2>
+
+        <p>
+          <a href="https://developer.mozilla.org/"> Visit MDN Web Docs </a>
+        </p>
+      </section>
+
+      <section>
+        <h2>Relative Path Examples</h2>
+
+        <p>
+          <a href="./about.html"> Open a page in the current directory </a>
+        </p>
+
+        <p>
+          <a href="../index.html"> Open a page in the parent directory </a>
+        </p>
+      </section>
+
+      <section>
+        <h2>Link States</h2>
+
+        <p>
+          Try hovering over the links, clicking them, and navigating with the
+          Tab key.
+        </p>
+
+        <p>
+          <a href="https://www.freecodecamp.org/"> Visit freeCodeCamp </a>
+        </p>
+
+        <p>
+          <a href="https://developer.mozilla.org/"> Visit MDN Web Docs </a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

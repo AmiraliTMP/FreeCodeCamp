@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<meta
+  name="description"
+  content="A practical reference covering HTML fundamentals, common elements, attributes, metadata, media, multimedia, paths, and links."
+/>
+
+<meta property="og:title" content="Basic HTML Review" />
+<meta property="og:type" content="website" />
+<meta
+  property="og:description"
+  content="Review essential HTML concepts with practical examples."
+/>
+
+<title>Basic HTML Review</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 32px 20px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #252525;
+    background-color: #f5f5f5;
+  }
+
+  header,
+  main,
+  footer {
+    margin-bottom: 32px;
+  }
+
+  section {
+    margin-bottom: 28px;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: 1.3;
+  }
+
+  h1 {
+    color: #202020;
+  }
+
+  h2 {
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e5e5e5;
+  }
+
+  code {
+    padding: 2px 5px;
+    background-color: #eeeeee;
+    border-radius: 4px;
+  }
+
+  pre {
+    overflow-x: auto;
+    padding: 16px;
+    background-color: #eeeeee;
+    border-radius: 6px;
+  }
+
+  pre code {
+    padding: 0;
+    background: none;
+  }
+
+  figure {
+    margin: 20px 0;
+  }
+
+  figure img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  iframe {
+    max-width: 100%;
+  }
+
+  .example-box {
+    margin: 16px 0;
+    padding: 16px;
+    background-color: #f9f9f9;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+  }
+
+  .link-examples a {
+    margin-right: 12px;
+  }
+
+  .link-examples a:link {
+    color: #0056b3;
+  }
+
+  .link-examples a:visited {
+    color: #6f42a5;
+  }
+
+  .link-examples a:hover {
+    color: #d63384;
+  }
+
+  .link-examples a:focus {
+    outline: 2px solid #ff9800;
+  }
+
+  .link-examples a:active {
+    color: #198754;
+  }
+
+  footer {
+    padding: 20px;
+    text-align: center;
+    color: #666666;
+    border-top: 1px solid #dddddd;
+  }
+</style>
+
+  </head>
+
+  <body>
+    <header>
+      <h1>Basic HTML Review</h1>
+
+  <p>
+    A practical collection of examples covering the fundamental
+    concepts of HTML, from document structure and common elements
+    to multimedia, paths, and links.
+  </p>
+</header>
+
+<main>
+  <section>
+    <h2>1. HTML Basics</h2>
+
+    <h3>HTML Elements</h3>
+
+    <p>
+      HTML elements are the building blocks of a web page.
+      Most elements contain an opening tag, content, and a closing tag.
+    </p>
+
+    <div class="example-box">
+      <h3>Example Heading</h3>
+      <p>This is a paragraph element.</p>
+    </div>
+
+    <h3>Void Elements</h3>
+
+    <p>
+      Void elements cannot contain content and do not need closing tags.
+      Examples include <code>img</code> and <code>meta</code>.
+    </p>
+
+    <pre><code>&lt;img src="image.jpg" alt="Description"&gt;
+
+<meta charset="UTF-8"></code></pre>
+
+    <h3>Attributes</h3>
+
+    <p>
+      Attributes provide additional information or define the behavior
+      of an element.
+    </p>
+
+    <pre><code>&lt;input type="text" required&gt;
+
+<input type="text" disabled></code></pre>
+
+    <h3>HTML Comments</h3>
+
+    <pre><code>&lt;!-- This is an HTML comment. --&gt;</code></pre>
+  </section>
+
+  <section>
+    <h2>2. Common HTML Elements</h2>
+
+<h3>Heading Levels</h3>
+
+<pre><code>&lt;h1&gt;Most important heading&lt;/h1&gt;
+&lt;h2&gt;Second-level heading&lt;/h2&gt;
+&lt;h3&gt;Third-level heading&lt;/h3&gt;
+&lt;h4&gt;Fourth-level heading&lt;/h4&gt;
+&lt;h5&gt;Fifth-level heading&lt;/h5&gt;
+&lt;h6&gt;Least important heading&lt;/h6&gt;</code></pre>
+
+    <p>
+      This is a paragraph containing regular text.
+    </p>
+
+    <h3>Images</h3>
+
+    <figure>
+      <img
+        src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg"
+        alt="Two tabby kittens sleeping together on a couch."
+      />
+      <figcaption>
+        An example of an image inside a figure element.
+      </figcaption>
+    </figure>
+
+    <h3>Links</h3>
+
+    <p>
+      <a href="https://www.freecodecamp.org">
+        Visit freeCodeCamp
+      </a>
+    </p>
+
+    <h3>Lists</h3>
+
+    <p>Unordered list:</p>
+
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+
+    <p>Ordered list:</p>
+
+    <ol>
+      <li>Learn HTML</li>
+      <li>Learn CSS</li>
+      <li>Learn JavaScript</li>
+    </ol>
+
+    <h3>Text Importance</h3>
+
+    <p>
+      This text contains <em>emphasized content</em>.
+    </p>
+
+    <p>
+      <strong>Important:</strong>
+      Always provide meaningful alternative text for images.
+    </p>
+
+    <h3>Buttons</h3>
+
+    <button type="button">Click Me</button>
+  </section>
+
+  <section>
+    <h2>3. IDs and Classes</h2>
+
+    <p>
+      An ID identifies a specific element, while classes can be
+      reused across multiple elements.
+    </p>
+
+    <div id="example-container" class="box">
+      <p class="text">This element has an ID and a class.</p>
+    </div>
+
+    <div class="box red-box">
+      <p>This element uses multiple classes.</p>
+    </div>
+
+    <pre><code>&lt;div id="example-container" class="box"&gt;
+
+<p class="text">Example content</p>
+</div></code></pre>
+</section>
+
+  <section>
+    <h2>4. HTML Entities</h2>
+
+    <p>HTML entities represent reserved characters.</p>
+
+    <ul>
+      <li>&amp; represents <code>&amp;amp;</code></li>
+      <li>&lt; represents <code>&amp;lt;</code></li>
+      <li>&gt; represents <code>&amp;gt;</code></li>
+      <li>&quot; represents <code>&amp;quot;</code></li>
+    </ul>
+
+    <pre><code>&lt;p&gt;This is an &amp;lt;img&amp;gt; element.&lt;/p&gt;</code></pre>
+  </section>
+
+  <section>
+    <h2>5. Linking External Resources</h2>
+
+    <h3>Stylesheets</h3>
+
+    <p>
+      The link element connects an HTML document to external resources.
+    </p>
+
+    <pre><code>&lt;link rel="stylesheet" href="./styles.css"&gt;</code></pre>
+
+    <h3>JavaScript</h3>
+
+    <p>
+      The script element can contain JavaScript or reference an
+      external JavaScript file.
+    </p>
+
+    <pre><code>&lt;script src="./script.js"&gt;&lt;/script&gt;</code></pre>
+  </section>
+
+  <section>
+    <h2>6. HTML Boilerplate and Metadata</h2>
+
+    <p>
+      An HTML boilerplate provides the basic structure required
+      by an HTML document.
+    </p>
+
+    <pre><code>&lt;!DOCTYPE html&gt;
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Web Page</title>
+</head>
+<body>
+<h1>Hello, HTML!</h1>
+</body>
+</html></code></pre>
+
+    <h3>Important Metadata</h3>
+
+    <pre><code>&lt;meta name="description"
+
+content="A description of this page.">
+
+<meta property="og:title"
+content="My Website">
+
+<meta property="og:type"
+content="website">
+
+<meta property="og:image"
+content="https://example.com/image.jpg">
+
+<meta property="og:url"
+content="https://example.com"></code></pre>
+
+    <p>
+      UTF-8 is a widely used character encoding. The
+      <code>charset</code> attribute specifies the encoding
+      in the document.
+    </p>
+  </section>
+
+  <section>
+    <h2>7. Media and Replaced Elements</h2>
+
+    <p>
+      Replaced elements obtain their content from an external
+      resource. Examples include images, videos, and iframes.
+    </p>
+
+    <h3>Embedded Content</h3>
+
+    <iframe
+      src="https://www.youtube.com/embed/PkZNo7MFNFg"
+      width="560"
+      height="315"
+      title="JavaScript Programming Tutorial"
+      allowfullscreen
+    ></iframe>
+
+    <pre><code>&lt;iframe
+
+src="video-url"
+width="560"
+height="315"
+title="Embedded Video"
+allowfullscreen
+></iframe></code></pre>
+
+    <h3>Image Optimization</h3>
+
+    <ul>
+      <li>Choose appropriate image dimensions.</li>
+      <li>Consider modern formats such as WebP and AVIF.</li>
+      <li>Use compression to reduce file size.</li>
+      <li>Check image licenses before using external assets.</li>
+    </ul>
+
+    <h3>SVG Graphics</h3>
+
+    <p>
+      SVG stands for Scalable Vector Graphics. SVG graphics
+      can be scaled without losing visual quality.
+    </p>
+
+    <div class="example-box">
+      <svg
+        width="120"
+        height="120"
+        viewBox="0 0 120 120"
+        role="img"
+        aria-label="A blue star drawn with SVG."
+      >
+        <polygon
+          points="60,5 73,43 113,43 81,67 93,107 60,83 27,107 39,67 7,43 47,43"
+          fill="#2878d0"
+        />
+      </svg>
+    </div>
+
+    <pre><code>&lt;svg width="120" height="120" viewBox="0 0 120 120"&gt;
+
+<circle cx="60" cy="60" r="40" fill="blue" />
+</svg></code></pre>
+</section>
+
+  <section>
+    <h2>8. Audio and Video</h2>
+
+    <h3>Audio</h3>
+
+    <p>
+      The audio element embeds sound files. The controls attribute
+      displays the browser's built-in playback controls.
+    </p>
+
+    <audio
+      src="https://cdn.freecodecamp.org/curriculum/js-music-player/cruising-for-a-musing.mp3"
+      controls
+    ></audio>
+
+    <pre><code>&lt;audio controls loop muted&gt;
+
+<source src="audio.ogg" type="audio/ogg">
+<source src="audio.mp3" type="audio/mpeg">
+</audio></code></pre>
+
+    <h3>Video</h3>
+
+    <p>
+      The video element embeds video content. The poster attribute
+      displays an image while the video is downloading.
+    </p>
+
+    <video
+      width="560"
+      controls
+      muted
+      poster="https://cdn.freecodecamp.org/curriculum/labs/past-event2.jpg"
+    >
+      <source
+        src="https://cdn.freecodecamp.org/curriculum/labs/what-is-the-map-method-and-how-does-it-work.mp4"
+        type="video/mp4"
+      />
+      Your browser does not support the video element.
+    </video>
+
+    <pre><code>&lt;video
+
+controls
+loop
+muted
+poster="preview.jpg"
+width="560"
+>
+<source src="video.mp4" type="video/mp4">
+</video></code></pre>
+
+    <h3>Important Attributes</h3>
+
+    <ul>
+      <li><code>controls</code>: displays playback controls.</li>
+      <li><code>autoplay</code>: requests automatic playback.</li>
+      <li><code>loop</code>: repeats playback.</li>
+      <li><code>muted</code>: starts in a muted state.</li>
+      <li><code>poster</code>: displays a video preview image.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>9. Target Attribute</h2>
+
+    <p>
+      The target attribute determines where a link opens.
+    </p>
+
+    <ul>
+      <li><code>_self</code>: current browsing context.</li>
+      <li><code>_blank</code>: new browsing context.</li>
+      <li><code>_parent</code>: parent browsing context.</li>
+      <li><code>_top</code>: top-most browsing context.</li>
+      <li><code>_unfencedTop</code>: experimental value.</li>
+    </ul>
+
+    <div class="example-box">
+      <a href="https://www.freecodecamp.org" target="_self">
+        Open in current context
+      </a>
+      <br>
+      <a
+        href="https://www.freecodecamp.org"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Open in a new tab
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>10. Absolute and Relative Paths</h2>
+
+    <p>Path syntax:</p>
+
+    <ul>
+      <li><code>/</code>: path separator.</li>
+      <li><code>.</code>: current directory.</li>
+      <li><code>..</code>: parent directory.</li>
+    </ul>
+
+    <h3>Examples</h3>
+
+    <pre><code>public/index.html
+
+./favicon.ico
+../src/index.css</code></pre>
+
+    <h3>Absolute URL</h3>
+
+    <pre><code>https://www.freecodecamp.org/</code></pre>
+
+    <h3>Relative Path</h3>
+
+    <pre><code>./about.html
+
+../images/photo.jpg
+./scripts/main.js</code></pre>
+</section>
+
+  <section>
+    <h2>11. CSS Link States</h2>
+
+    <p>
+      CSS pseudo-classes allow links to be styled according to
+      their current state.
+    </p>
+
+    <ul>
+      <li><code>:link</code>: unvisited link.</li>
+      <li><code>:visited</code>: previously visited link.</li>
+      <li><code>:hover</code>: pointer is over the link.</li>
+      <li><code>:focus</code>: link has focus.</li>
+      <li><code>:active</code>: link is being activated.</li>
+    </ul>
+
+    <div class="example-box link-examples">
+      <a href="https://www.freecodecamp.org">freeCodeCamp</a>
+      <a href="https://developer.mozilla.org">MDN Web Docs</a>
+    </div>
+
+    <p>
+      The commonly taught order is:
+      <strong>LVHFA</strong> — Link, Visited, Hover, Focus, Active.
+    </p>
+
+    <pre><code>a:link {
+
+color: blue;
+}
+
+a:visited {
+color: purple;
+}
+
+a:hover {
+color: red;
+}
+
+a:focus {
+outline: 2px solid orange;
+}
+
+a:active {
+color: green;
+}</code></pre>
+</section>
+</main>
+
+<footer>
+  <p>Basic HTML Review | freeCodeCamp Learning Archive</p>
+</footer>
+
+  </body>
+</html>

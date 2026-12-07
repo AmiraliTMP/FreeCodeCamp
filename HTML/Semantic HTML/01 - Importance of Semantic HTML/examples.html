@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Practical examples of semantic HTML, document hierarchy, and modern alternatives to deprecated presentational elements."
+    />
+    <title>Semantic HTML - Practical Examples</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 32px 20px;
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+        color: #242424;
+        background-color: #f4f6f8;
+      }
+
+      header,
+      main,
+      footer {
+        margin-bottom: 28px;
+      }
+
+      header,
+      section,
+      article,
+      footer {
+        padding: 24px;
+        background-color: #ffffff;
+        border: 1px solid #dddddd;
+        border-radius: 8px;
+      }
+
+      section,
+      article {
+        margin-bottom: 24px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        line-height: 1.3;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      nav a {
+        color: #1558a6;
+        text-decoration: none;
+      }
+
+      nav a:hover {
+        text-decoration: underline;
+      }
+
+      .example-box {
+        margin: 16px 0;
+        padding: 16px;
+        background-color: #f1f4f8;
+        border-radius: 6px;
+      }
+
+      .page-title {
+        color: #1558a6;
+        font-size: 2.2rem;
+        text-align: center;
+      }
+
+      .notice {
+        padding: 12px;
+        background-color: #fff3cd;
+        border-left: 4px solid #e0a000;
+      }
+
+      code,
+      pre {
+        font-family: Consolas, monospace;
+      }
+
+      pre {
+        overflow-x: auto;
+        padding: 16px;
+        background-color: #eeeeee;
+        border-radius: 6px;
+      }
+
+      footer {
+        text-align: center;
+        color: #666666;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Semantic HTML Examples</h1>
+
+      <p>
+        Explore how semantic HTML communicates the meaning and structure of a
+        webpage.
+      </p>
+
+      <nav aria-label="Main navigation">
+        <a href="#semantic-elements">Semantic Elements</a>
+        <a href="#heading-hierarchy">Heading Hierarchy</a>
+        <a href="#presentational-html">Presentational HTML</a>
+        <a href="#modern-approach">Modern Approach</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="semantic-elements">
+        <h2>1. Semantic Elements</h2>
+
+        <p>
+          Semantic elements describe the purpose of the content they contain.
+        </p>
+
+        <div class="example-box">
+          <h3>Navigation</h3>
+
+          <nav aria-label="Example navigation">
+            <a href="#semantic-elements">Home</a>
+            <a href="#heading-hierarchy">Learning</a>
+            <a href="#modern-approach">Resources</a>
+          </nav>
+        </div>
+
+        <article>
+          <h3>Understanding HTML</h3>
+
+          <p>HTML provides the structure and meaning of content on the web.</p>
+        </article>
+
+        <p>
+          A <code>div</code> can still be useful when a generic container is
+          needed, but it does not communicate a specific semantic role.
+        </p>
+      </section>
+
+      <section id="heading-hierarchy">
+        <h2>2. Heading Hierarchy</h2>
+
+        <p>Heading elements organize content into a logical hierarchy.</p>
+
+        <div class="example-box">
+          <h3>Front-End Development</h3>
+
+          <h4>HTML</h4>
+          <p>Defines webpage structure.</p>
+
+          <h4>CSS</h4>
+          <p>Controls webpage presentation.</p>
+
+          <h4>JavaScript</h4>
+          <p>Adds behavior and interactivity.</p>
+        </div>
+
+        <h3>Example of Heading Markup</h3>
+
+        <pre><code>&lt;h1&gt;Web Development&lt;/h1&gt;
+
+&lt;h2&gt;Front-End Development&lt;/h2&gt;
+
+&lt;h3&gt;HTML&lt;/h3&gt;
+&lt;h3&gt;CSS&lt;/h3&gt;
+
+&lt;h2&gt;Back-End Development&lt;/h2&gt;</code></pre>
+
+        <p class="notice">
+          Remember: choose heading levels according to content hierarchy, not
+          simply because of their default font size.
+        </p>
+      </section>
+
+      <section id="presentational-html">
+        <h2>3. Presentational HTML</h2>
+
+        <p>
+          Older HTML included elements that focused on visual presentation.
+          These elements are deprecated and should not be used in modern
+          development.
+        </p>
+
+        <h3>Examples of Deprecated Elements</h3>
+
+        <ul>
+          <li>
+            <code>&lt;font&gt;</code> — historically controlled text size and
+            color.
+          </li>
+          <li><code>&lt;center&gt;</code> — historically centered content.</li>
+          <li><code>&lt;big&gt;</code> — historically increased text size.</li>
+        </ul>
+
+        <p>Use CSS instead of relying on deprecated presentational elements.</p>
+      </section>
+
+      <section id="modern-approach">
+        <h2>4. A Modern Semantic Approach</h2>
+
+        <h3>Semantic HTML</h3>
+
+        <p>
+          The following heading uses an appropriate element for a page title.
+        </p>
+
+        <h1 class="page-title">Welcome to Web Development</h1>
+
+        <h3>CSS Controls Appearance</h3>
+
+        <pre><code>&lt;h1 class="page-title"&gt;
+  Welcome to Web Development
+&lt;/h1&gt;</code></pre>
+
+        <pre><code>.page-title {
+  color: #1558a6;
+  font-size: 2.2rem;
+  text-align: center;
+}</code></pre>
+
+        <h3>Document Structure</h3>
+
+        <pre><code>&lt;header&gt;
+  &lt;nav&gt;
+    &lt;a href="/"&gt;Home&lt;/a&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;About HTML&lt;/h2&gt;
+    &lt;p&gt;HTML structures webpage content.&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+  &lt;p&gt;Website information&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+      </section>
+    </main>
+
+    <footer>
+      <p>Semantic HTML - freeCodeCamp Learning Archive</p>
+    </footer>
+  </body>
+</html>
