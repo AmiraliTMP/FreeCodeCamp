@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Introduction</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #101010;
+        color: white;
+        text-align: center;
+        padding: 60px 20px;
+      }
+
+      h1 {
+        color: #00e5ff;
+      }
+
+      button {
+        background: #ff2e93;
+        color: white;
+        border: none;
+        padding: 12px 24px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Hello, World!</h1>
+    <p id="message">Click the button to interact with JavaScript.</p>
+
+    <button onclick="changeMessage()">Click me</button>
+
+    <script>
+      function changeMessage() {
+        document.getElementById("message").textContent =
+          "JavaScript makes websites interactive!";
+      }
+    </script>
+  </body>
+</html>
