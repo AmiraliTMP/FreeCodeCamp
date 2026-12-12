@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Semantic HTML – Examples</title>
+
+    <style>
+      body {
+        max-width: 900px;
+        margin: 40px auto;
+        padding: 0 20px;
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+        color: #222;
+      }
+
+      section {
+        margin-bottom: 40px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #ddd;
+      }
+
+      figure {
+        margin: 20px 0;
+      }
+
+      figure img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      pre {
+        padding: 16px;
+        overflow-x: auto;
+        background: #f2f2f2;
+        border-radius: 6px;
+      }
+
+      code {
+        font-family: Consolas, monospace;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- 1. Document Structure -->
+
+    <header>
+      <h1>Semantic HTML Review</h1>
+      <p>A collection of semantic HTML examples.</p>
+
+      <!-- 2. Navigation -->
+      <nav>
+        <ul>
+          <li><a href="#structure">Document Structure</a></li>
+          <li><a href="#text-semantics">Text Semantics</a></li>
+          <li><a href="#quotations">Quotations</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#date-time">Date and Time</a></li>
+          <li><a href="#code">Computer Code</a></li>
+          <li><a href="#specialized">Specialized Elements</a></li>
+          <li><a href="#ruby">Ruby Annotations</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 3. Header, Main, Section, Article, Figure -->
+
+      <section id="structure">
+        <h2>Document Structure</h2>
+
+        <h3>Heading Hierarchy</h3>
+
+        <h1>Level 1 Heading</h1>
+        <h2>Level 2 Heading</h2>
+        <h3>Level 3 Heading</h3>
+        <h4>Level 4 Heading</h4>
+        <h5>Level 5 Heading</h5>
+        <h6>Level 6 Heading</h6>
+
+        <h3>Section</h3>
+        <section>
+          <h4>About Me</h4>
+          <p>Hi, I am Jane Doe and I am a web developer.</p>
+        </section>
+
+        <h3>Article</h3>
+        <article>
+          <h4>My First Blog Post</h4>
+          <p>This is the content of my first blog post.</p>
+        </article>
+
+        <h3>Figure and Figcaption</h3>
+        <figure>
+          <img
+            src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg"
+            alt="Two tabby kittens sleeping together on a couch."
+          />
+          <figcaption>Cats <strong>hate</strong> other cats.</figcaption>
+        </figure>
+      </section>
+
+      <!-- 4. Text Semantics -->
+
+      <section id="text-semantics">
+        <h2>Text Semantics and Emphasis</h2>
+
+        <h3>Emphasis</h3>
+        <p>Never give up on <em>your</em> dreams.</p>
+
+        <h3>Idiomatic Text</h3>
+        <p>
+          There is a certain
+          <i lang="fr">je ne sais quoi</i>
+          in the air.
+        </p>
+
+        <h3>Strong Importance</h3>
+        <p>
+          <strong>Warning:</strong>
+          This product may cause allergic reactions.
+        </p>
+
+        <h3>Bring Attention To</h3>
+        <p>
+          We tested several products, including the
+          <b>SuperSound 3000</b> for audio quality, the
+          <b>QuickCharge Pro</b> for fast charging, and the
+          <b>Ecoclean Vacuum</b> for cleaning.
+        </p>
+
+        <h3>Description Lists</h3>
+
+        <dl>
+          <dt>HTML</dt>
+          <dd>HyperText Markup Language</dd>
+
+          <dt>CSS</dt>
+          <dd>Cascading Style Sheets</dd>
+
+          <dt>JavaScript</dt>
+          <dd>
+            A programming language used to create interactive web experiences.
+          </dd>
+        </dl>
+      </section>
+
+      <!-- 5. Quotations and Citations -->
+
+      <section id="quotations">
+        <h2>Quotations and Citations</h2>
+
+        <h3>Block Quotation</h3>
+
+        <blockquote
+          cite="https://www.freecodecamp.org/news/learn-to-code-book/"
+        >
+          Can you imagine what it would be like to be a successful developer? To
+          have built software systems that people rely upon?
+        </blockquote>
+
+        <h3>Citation</h3>
+
+        <p>
+          - Quincy Larson,
+          <cite>How to Learn to Code and Get a Developer Job [Full Book]</cite>
+        </p>
+
+        <h3>Inline Quotation</h3>
+
+        <p>
+          As Quincy Larson said,
+          <q cite="https://www.freecodecamp.org/news/learn-to-code-book/">
+            Momentum is everything.
+          </q>
+        </p>
+      </section>
+
+      <!-- 6. Abbreviations and Contact Information -->
+
+      <section id="contact">
+        <h2>Abbreviations and Contact Information</h2>
+
+        <h3>Abbreviation</h3>
+
+        <p>
+          <abbr title="HyperText Markup Language">HTML</abbr>
+          is the foundation of the web.
+        </p>
+
+        <h3>Address</h3>
+
+        <address>
+          123 Main Street<br />
+          Springfield, IL 62701
+        </address>
+
+        <h3>Telephone and Email Links</h3>
+
+        <p>
+          <a href="tel:+11234567890">Call us</a>
+        </p>
+
+        <p>
+          <a href="mailto:example@email.com">Email us</a>
+        </p>
+      </section>
+
+      <!-- 7. Date and Time -->
+
+      <section id="date-time">
+        <h2>Date and Time</h2>
+
+        <h3>Time Element</h3>
+
+        <p>
+          The reservations are for
+          <time datetime="20:00">20:00</time>.
+        </p>
+
+        <h3>ISO 8601 Date and Time</h3>
+
+        <p>
+          Event date:
+          <time datetime="2026-12-12T20:00:00">
+            December 12, 2026 at 8:00 PM
+          </time>
+        </p>
+      </section>
+
+      <!-- 8. Superscript and Subscript -->
+
+      <section id="mathematics">
+        <h2>Mathematical and Chemical Notation</h2>
+
+        <h3>Superscript</h3>
+
+        <p>2<sup>2</sup> (2 squared) is 4.</p>
+        <p>Today is the 1<sup>st</sup> of January.</p>
+        <p>
+          Superior lettering: <strong>M<sup>gr</sup></strong
+          >.
+        </p>
+
+        <h3>Subscript</h3>
+
+        <p>Water: H<sub>2</sub>O.</p>
+        <p>Carbon dioxide: CO<sub>2</sub>.</p>
+        <p>Mathematical variable: x<sub>1</sub>.</p>
+      </section>
+
+      <!-- 9. Computer Code -->
+
+      <section id="code">
+        <h2>Representing Computer Code</h2>
+
+        <h3>Inline Code</h3>
+
+        <p>
+          Use <code>color: blue;</code>
+          to change text color in CSS.
+        </p>
+
+        <h3>Preformatted Code</h3>
+
+        <pre><code>body {
+  color: red;
+  background: black;
+}</code></pre>
+      </section>
+
+      <!-- 10. U, S, DEL, INS -->
+
+      <section id="specialized">
+        <h2>Specialized Text Elements</h2>
+
+        <h3>Unarticulated Annotation</h3>
+
+        <p>
+          Check your
+          <u>inccccort</u>
+          <u>spling</u>
+          <u>issses</u>.
+        </p>
+
+        <h3>Strikethrough</h3>
+
+        <p>
+          <s>Tomorrow's hike will be meeting at noon.</s>
+        </p>
+
+        <p>Due to unforeseen weather conditions, the hike has been canceled.</p>
+
+        <h3>Deleted and Inserted Text</h3>
+
+        <p>
+          The meeting is scheduled for
+          <del>Monday</del>
+          <ins>Wednesday</ins>.
+        </p>
+      </section>
+
+      <!-- 11. Ruby Annotations -->
+
+      <section id="ruby">
+        <h2>Ruby Annotations</h2>
+
+        <p>
+          Japanese pronunciation:
+
+          <ruby>
+            明日
+            <rp>(</rp>
+            <rt>Ashita</rt>
+            <rp>)</rp>
+          </ruby>
+        </p>
+      </section>
+
+      <!-- 12. Internal Links -->
+
+      <section id="internal-links">
+        <h2>Internal Links</h2>
+
+        <p>
+          <a href="#structure">Go to Document Structure</a>
+        </p>
+
+        <p>
+          <a href="#text-semantics">Go to Text Semantics</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Semantic HTML Review – freeCodeCamp Responsive Web Design v9</p>
+    </footer>
+  </body>
+</html>

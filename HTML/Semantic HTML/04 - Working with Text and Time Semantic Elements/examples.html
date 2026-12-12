@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Working with Text and Time Semantic Elements</title>
+
+    <style>
+      body {
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 0 20px;
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+        color: #222;
+      }
+
+      section {
+        margin-bottom: 40px;
+      }
+
+      blockquote {
+        margin: 20px 0;
+        padding: 12px 20px;
+        border-left: 4px solid #777;
+        background-color: #f5f5f5;
+      }
+
+      cite {
+        font-style: italic;
+      }
+
+      address {
+        padding: 20px;
+        background-color: #f5f5f5;
+        border-radius: 8px;
+        font-style: normal;
+      }
+
+      abbr {
+        text-decoration: underline dotted;
+        cursor: help;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Working with Text and Time Semantic Elements</h1>
+
+    <section>
+      <h2>1. Quotations</h2>
+
+      <h3>Block Quotation</h3>
+
+      <blockquote cite="https://www.freecodecamp.org/news/learn-to-code-book/">
+        <p>
+          Build your projects. Show them to your friends. Build projects for
+          your friends.
+        </p>
+        <p>Build your network. Help the people you meet along the way.</p>
+      </blockquote>
+
+      <p>
+        — Quincy Larson,
+        <cite>How to Learn to Code and Get a Developer Job</cite>
+      </p>
+
+      <h3>Inline Quotation</h3>
+
+      <p>
+        Quincy Larson said,
+        <q cite="https://www.freecodecamp.org/news/learn-to-code-book/">
+          Momentum is everything.
+        </q>
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Abbreviations</h2>
+
+      <p>
+        <abbr title="HyperText Markup Language">HTML</abbr>
+        is the foundation of the web.
+      </p>
+
+      <p>
+        <abbr title="Cascading Style Sheets">CSS</abbr>
+        controls the presentation of webpages.
+      </p>
+
+      <p>
+        <abbr title="Graphical User Interface">GUI</abbr>
+        stands for Graphical User Interface.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Contact Information</h2>
+
+      <address>
+        <h3>Example Company</h3>
+
+        <p>
+          1234 Elm Street<br />
+          Springfield, IL 62701<br />
+          United States
+        </p>
+
+        <p>
+          Phone:
+          <a href="tel:+15555555555">+1 (555) 555-5555</a>
+        </p>
+
+        <p>
+          Email:
+          <a href="mailto:contact@example.com"> contact@example.com </a>
+        </p>
+      </address>
+    </section>
+
+    <section>
+      <h2>4. Dates and Times</h2>
+
+      <p>
+        The meeting starts at
+        <time datetime="20:00">8:00 PM</time>.
+      </p>
+
+      <p>
+        The graduation ceremony is scheduled for
+        <time datetime="2026-06-15T15:00"> June 15, 2026 at 3:00 PM </time>.
+      </p>
+
+      <p>
+        This article was published on
+        <time datetime="2026-12-12">December 12, 2026</time>.
+      </p>
+    </section>
+  </body>
+</html>
